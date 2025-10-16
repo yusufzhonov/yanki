@@ -1,0 +1,261 @@
+@media (max-width: 1200px) {
+    .container {
+        width: 900px;
+    }
+
+    .main_grid {
+        gap: 15px;
+    }
+
+    .item {
+        width: 220px;
+    }
+
+    .brand {
+        width: 220px;
+    }
+}
+
+@media (max-width: 992px) {
+    .container {
+        width: 750px;
+    }
+
+    .nav_links a {
+        font-size: 14px;
+    }
+
+    .yanki {
+        width: 120px;
+    }
+
+    .nav_panel img {
+        width: 17px;
+        height: 17px;
+    }
+
+    h1 {
+        font-size: 42px;
+    }
+
+    .new {
+        font-size: 14px;
+    }
+
+    .main h2 {
+        font-size: 32px;
+    }
+
+    .main_grid {
+        gap: 2px;
+    }
+
+    .item {
+        width: 180px;
+    }
+
+    .brand {
+        width: 180px;
+    }
+
+    .name {
+        font-size: 18px;
+    }
+
+    .form h2 {
+        font-size: 30px;
+    }
+
+    input {
+        width: 500px;
+        height: 45px;
+    }
+
+    .form_btn {
+        width: 500px;
+        height: 45px;
+    }
+
+    .form_text {
+        font-size: 14px;
+    }
+
+    .desc h3 {
+        font-size: 16px;
+    }
+
+    .desc a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        width: 560px;
+    }
+
+    .nav_links a {
+        font-size: 14px;
+    }
+
+    .yanki {
+        width: 100px;
+    }
+
+    .nav_panel img {
+        width: 17px;
+        height: 17px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    .new {
+        font-size: 12px;
+    }
+
+    .main h2 {
+        font-size: 30px;
+    }
+
+    .main_grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .item {
+        width: 275px;
+    }
+
+    .brand {
+        width: 275px;
+    }
+
+    .form h2 {
+        font-size: 28px;
+    }
+
+    input {
+        width: 450px;
+        height: 40px;
+    }
+
+    .form_btn {
+        width: 450px;
+        height: 40px;
+    }
+
+    .form_text {
+        font-size: 12px;
+    }
+
+    .desc h3 {
+        font-size: 16px;
+    }
+
+    .desc a {
+        font-size: 12px;
+    }
+}
+
+@media (max-width: 576px) {
+    .container {
+        max-width: 100%;
+    }
+
+    .header {
+        padding: 20px 20px;
+        background-image: url(../images/media_hero-bg.png);
+        background-repeat: no-repeat;
+        background-position: center top;
+        background-size: cover;
+        height: 100vh;
+    }
+
+    .burger {
+        display: block;
+        width: 44px;
+        height: 34px;
+        cursor: pointer;
+    }
+
+    .nav_panel img {
+        width: 30px;
+        height: 30px;
+    }
+
+    .nav_links {
+        display: none;
+    }
+
+    .nav_panel img:nth-child(1) {
+        display: none;
+    }
+
+    .nav_panel img:nth-child(2) {
+        display: none;
+    }
+
+    .hero {
+        padding-top: 250px;
+    }
+    
+    .main {
+        padding: 60px 20px;
+    }
+
+    .main_grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 5px;
+    }
+
+    .main_grid div:nth-child(3) {
+        display: none;
+    }
+
+    .main_grid div:nth-child(4) {
+        display: none;
+    }
+
+    .item {
+        width: 250px;
+    }
+
+    .brand {
+        width: 250px;
+    }
+
+    .form {
+        padding: 0 20px 60px;
+    }
+
+    input {
+        width: 480px;
+        height: 45px;
+    }
+
+    .form_btn {
+        width: 480px;
+        height: 45px;
+    }
+
+    .footer {
+        padding: 0 20px 48px;
+    }
+
+    .footer_grid {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .desc h3 {
+        font-size: 28px;
+    }
+
+    .desc a {
+        font-size: 22px;
+    }
+}
